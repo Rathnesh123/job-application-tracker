@@ -360,10 +360,10 @@ What the suite verifies:
 | Dashboard | Applications List | Add / Edit Form | Application Details |
 | --- | --- | --- | --- |
 | Dashboard<img width="1917" height="927" alt="image" src="https://github.com/user-attachments/assets/ecbe9293-888c-470c-913d-23b80d4495bb" />
-) | ATS Analyzer<img width="1916" height="928" alt="image" src="https://github.com/user-attachments/assets/513053c0-2e8d-487b-b8c8-c776cc74abec" />
-) | Form<img width="1916" height="927" alt="image" src="https://github.com/user-attachments/assets/ffcb0775-b98d-4a2f-822c-a8457abdde86" />
-) | Assinments<img width="1917" height="927" alt="image" src="https://github.com/user-attachments/assets/e956e09b-fd48-4960-ba6a-76ced38df415" />
-) |
+ | ATS Analyzer<img width="1916" height="928" alt="image" src="https://github.com/user-attachments/assets/513053c0-2e8d-487b-b8c8-c776cc74abec" />
+ | Form<img width="1916" height="927" alt="image" src="https://github.com/user-attachments/assets/ffcb0775-b98d-4a2f-822c-a8457abdde86" />
+ | Assinments<img width="1917" height="927" alt="image" src="https://github.com/user-attachments/assets/e956e09b-fd48-4960-ba6a-76ced38df415" />
+ |
 
 ---
 
