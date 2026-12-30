@@ -355,9 +355,7 @@ What the suite verifies:
 
 ## Screenshots
 
-> *Add screenshots after running the app locally and capturing your browser views.*
 
-| Dashboard | Applications List | Add / Edit Form | Application Details |
 | --- | --- | --- | --- |
 | Dashboard<img width="1917" height="927" alt="image" src="https://github.com/user-attachments/assets/ecbe9293-888c-470c-913d-23b80d4495bb" />
  | ATS Analyzer<img width="1916" height="928" alt="image" src="https://github.com/user-attachments/assets/513053c0-2e8d-487b-b8c8-c776cc74abec" />
