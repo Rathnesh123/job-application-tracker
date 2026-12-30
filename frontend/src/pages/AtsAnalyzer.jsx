@@ -253,7 +253,7 @@ const AtsAnalyzer = ({ showToast }) => {
           <div className="card-header" style={{ marginBottom: 12 }}>
             <div>
               <h2 className="card-title">2. Your Resume Text</h2>
-              <p className="card-subtitle">Paste plain text or upload a `.txt` / `.md` file</p>
+              <p className="card-subtitle">Paste plain text or upload a .txt or .md file</p>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
               <input
