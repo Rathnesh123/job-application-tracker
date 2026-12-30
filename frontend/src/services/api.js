@@ -1,11 +1,12 @@
 import axios from 'axios';
 
-const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api';
+const API_BASE_URL = (
+  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api'
+).replace(/\/+$/, '');
 
 const api = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 10000,
+  timeout: 60000, // Allow time for free-tier cloud cold starts (e.g., Render)
   headers: {
     'Content-Type': 'application/json',
   },
@@ -28,11 +29,10 @@ export const extractApiError = (error) => {
   }
 
   if (error.request) {
-    // Request left the browser but no response came back (backend down / CORS / network issue)
+    // Request left the browser but no response came back (backend down / cold start / CORS / network issue)
     return {
       status: 0,
-      message:
-        'Unable to reach the server. Please verify the backend is running on http://localhost:5000.',
+      message: `Unable to reach the server at ${API_BASE_URL}. Wait 30–60s if the backend is waking up, then click Retry.`,
       fieldErrors: null,
     };
   }
@@ -48,7 +48,7 @@ export const extractApiError = (error) => {
  * Check backend API & MongoDB health status.
  */
 export const fetchHealthStatus = async () => {
-  const response = await api.get('/health', { timeout: 4000 });
+  const response = await api.get('/health', { timeout: 20000 });
   return response.data;
 };
 
