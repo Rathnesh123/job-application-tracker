@@ -380,20 +380,16 @@ What the suite verifies:
 
 Document 3–5 actual development activities below:
 
-### Activity 1: [Replace with short task title]
-1. **Task performed:** _Describe what you were building, debugging, or refactoring._
-2. **How Code0 assisted:** _Explain what prompt/action you used and what Code0 suggested or generated._
-3. **What I independently verified:** _Explain how you reviewed, tested, or modified the output (e.g., browser check, Postman, unit test, code review)._
-4. **Final result:** _Describe the working outcome and anything you learned._
+### Activity 1: [project-analysis]
+<img width="1611" height="847" alt="Screenshot 2027-01-01 151226" src="https://github.com/user-attachments/assets/dbc687b1-9cd0-452e-ad5b-cd21857b3540" />
 
-### Activity 2: [Replace with short task title]
-1. **Task performed:** _..._
-2. **How Code0 assisted:** _..._
-3. **What I independently verified:** _..._
-4. **Final result:** _..._
 
-### Activity 3: [Replace with short task title]
-1. **Task performed:** _..._
-2. **How Code0 assisted:** _..._
-3. **What I independently verified:** _..._
-4. **Final result:** _..._
+### Activity 2: [feature-analysis]
+<img width="1503" height="862" alt="Screenshot 2027-01-01 151251" src="https://github.com/user-attachments/assets/ea0c3fc0-eb34-413b-b8dd-0f2a410b89e5" />
+<img width="1500" height="862" alt="Screenshot 2027-01-01 151308" src="https://github.com/user-attachments/assets/241392b9-0006-4499-b62b-01827f5146a7" />
+
+
+
+### Activity 3: [bug-investigation]
+<img width="1616" height="863" alt="Screenshot 2027-01-01 151340" src="https://github.com/user-attachments/assets/40a6fffb-f1cf-417c-8a01-037dc8e51f9c" />
+
