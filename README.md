@@ -376,9 +376,8 @@ What the suite verifies:
 
 ## Code0 AI Development Experience
 
-> **Template — fill this section in only with real activities you perform using the Code0 AI extension in VS Code.** Do not include fabricated entries.
 
-Document 3–5 actual development activities below:
+
 
 ### Activity 1: [project-analysis]
 <img width="1611" height="847" alt="Screenshot 2027-01-01 151226" src="https://github.com/user-attachments/assets/dbc687b1-9cd0-452e-ad5b-cd21857b3540" />
